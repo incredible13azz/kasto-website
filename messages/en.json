@@ -1,0 +1,1138 @@
+{
+  "nav": {
+    "products": "Products",
+    "pricing": "Pricing",
+    "customers": "Customers",
+    "about": "About",
+    "resources": "Resources",
+    "signIn": "Sign in",
+    "bookDemo": "Book a demo",
+    "blog": "Blog",
+    "guides": "Guides",
+    "products_menu": {
+      "pms": {
+        "name": "Kasto PMS",
+        "desc": "Cloud property management built for speed"
+      },
+      "rms": {
+        "name": "Kasto RMS",
+        "desc": "Real-time yield, less guesswork"
+      },
+      "bookingEngine": {
+        "name": "Kasto Booking Engine",
+        "desc": "Direct bookings, zero commission",
+        "soon": true
+      },
+      "channelManager": {
+        "name": "Kasto Channel Manager",
+        "desc": "Kasto OTA connectivity for rates, availability, and bookings"
+      },
+      "rateInsight": {
+        "name": "Kasto Rate Insight",
+        "desc": "See your competition, price with confidence"
+      },
+      "digitalMarketing": {
+        "name": "Kasto Digital Marketing",
+        "desc": "Ads, social, and SEO built for hotels"
+      },
+      "consulting": {
+        "name": "Hotel E-commerce Consulting",
+        "desc": "Strategy from a team that runs 75+ properties"
+      }
+    }
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "resources": "Resources",
+    "legal": "Legal",
+    "links": {
+      "pms": "PMS",
+      "rms": "RMS",
+      "bookingEngine": "Booking Engine",
+      "channelManager": "Channel Manager",
+      "rateInsight": "Rate Insight",
+      "digitalMarketing": "Digital Marketing",
+      "consulting": "Consulting",
+      "about": "About",
+      "customers": "Customers",
+      "careers": "Careers",
+      "contact": "Contact",
+      "blog": "Blog",
+      "guides": "Guides",
+      "helpCenter": "Help center",
+      "apiDocs": "API docs",
+      "terms": "Terms",
+      "privacy": "Privacy",
+      "dpa": "DPA",
+      "status": "Status"
+    },
+    "copyright": "บริษัท โอกาสโต จำกัด (Okasto Co., Ltd.)"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "THE HOTEL OPERATING SYSTEM",
+      "h1": "Run a smarter hotel",
+      "subhead": "Kasto gives independent hotels and small chains the same revenue, distribution, and operations tools the big brands use — plus a team that's already managing 75+ properties",
+      "cta1": "Book a demo",
+      "cta2": "See products"
+    },
+    "trust": {
+      "text": "Trusted by 75+ hotels across Thailand"
+    },
+    "suite": {
+      "eyebrow": "THE KASTO SUITE",
+      "h2": "Seven tools, one hotel stack",
+      "subhead": "Each product works standalone, together, they share data — so your PMS knows what your RMS is pricing, your Channel Manager keeps OTAs in sync, and Rate Insight keeps the market visible",
+      "servicesLabel": "EXPERT SERVICES"
+    },
+    "showcase": {
+      "eyebrow": "LIVE PRODUCT VIEWS",
+      "h2": "See the operating layer in motion",
+      "subhead": "Switch between PMS, RMS, and Rate Insight screens to preview how the Kasto stack feels in day-to-day hotel operations"
+    },
+    "products": [
+      {
+        "slug": "pms",
+        "name": "Kasto PMS",
+        "tagline": "Cloud property management built for speed",
+        "bullets": [
+          "Fast, stable, always on",
+          "Built-in guest CRM",
+          "For 1–75+ room properties"
+        ]
+      },
+      {
+        "slug": "rms",
+        "name": "Kasto RMS",
+        "tagline": "Real-time yield, less guesswork",
+        "bullets": [
+          "Adjusts rates 24/7",
+          "Competitor-aware pricing",
+          "Rule-based guardrails"
+        ]
+      },
+      {
+        "slug": "booking-engine",
+        "name": "Kasto Booking Engine",
+        "tagline": "Direct bookings, zero commission",
+        "bullets": [
+          "Mobile-first checkout",
+          "PMS + RMS integrated",
+          "No OTA commission"
+        ],
+        "soon": true
+      },
+      {
+        "slug": "channel-manager",
+        "name": "Kasto Channel Manager",
+        "tagline": "OTA connectivity under the Kasto brand",
+        "bullets": [
+          "Connect Booking.com, Airbnb, Expedia, Agoda, Trip.com, and 56 OTA partners",
+          "Sync rates, availability, restrictions, and bookings",
+          "Built into the Kasto distribution stack"
+        ]
+      },
+      {
+        "slug": "rate-insight",
+        "name": "Kasto Rate Insight",
+        "tagline": "See your competition, price with confidence",
+        "bullets": [
+          "Track up to 10 competitors",
+          "Real-time price alerts",
+          "AI-powered recommendations"
+        ]
+      },
+      {
+        "slug": "digital-marketing",
+        "name": "Kasto Digital Marketing",
+        "tagline": "Ads, social, and SEO built for hotels",
+        "bullets": [
+          "Meta + Google + TikTok",
+          "Hotel-specialist team",
+          "ROAS attribution"
+        ]
+      },
+      {
+        "slug": "consulting",
+        "name": "Hotel E-commerce Consulting",
+        "tagline": "Strategy from a team that runs 75+ properties",
+        "bullets": [
+          "OTA channel management",
+          "Revenue strategy",
+          "No lock-in on tech stack"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "value": "+22%",
+        "label": "Average RevPAR lift across managed properties",
+        "unit": "RevPAR"
+      },
+      {
+        "value": "75+",
+        "label": "Hotels currently managed by the Kasto team",
+        "unit": "hotels"
+      },
+      {
+        "value": "10+",
+        "label": "Combined OTA experience on the founding team",
+        "unit": "years"
+      }
+    ],
+    "proof": {
+      "quote": "We moved to Kasto and our direct bookings finally started growing without us chasing every OTA. The team feels like part of our hotel, not a vendor",
+      "name": "K. Ann",
+      "role": "Owner",
+      "property": "Three Sukhumvit, Bangkok"
+    },
+    "segments": {
+      "h2": "Built for every property size",
+      "small": {
+        "title": "For hotels 1–75 rooms",
+        "desc": "Boutique hotels, resorts, serviced apartments, B&Bs, use the full suite or just one tool",
+        "cta": "See plans"
+      },
+      "large": {
+        "title": "For hotels 75+ rooms",
+        "desc": "Custom enterprise pricing, dedicated revenue consulting, white-glove onboarding",
+        "cta": "Talk to us"
+      }
+    },
+    "cta": {
+      "headline": "Stop juggling four systems, run your hotel on one",
+      "cta1": "Book a demo",
+      "cta2": "Talk to a revenue expert"
+    }
+  },
+  "pms": {
+    "hero": {
+      "eyebrow": "KASTO PMS",
+      "h1": "The PMS your front desk will actually like",
+      "subhead": "A cloud property management system built for speed, stability, and the way Thai hotels actually work, plus a built-in guest CRM so you know who's returning — and how many times",
+      "cta1": "Start free trial",
+      "cta2": "Book a demo"
+    },
+    "why": {
+      "h2": "Why Kasto PMS",
+      "features": [
+        {
+          "title": "Fast & always on",
+          "desc": "Cloud-native, sub-second response times, 99.9% uptime SLA",
+          "body": "No on-prem servers, no overnight backups to worry about, access from any device, anywhere"
+        },
+        {
+          "title": "Built-in guest CRM",
+          "desc": "Know every guest's history at a glance",
+          "body": "See stay count, total spend, room preferences, allergies, special requests, turn one-time bookers into repeat guests"
+        },
+        {
+          "title": "Right-sized for your property",
+          "desc": "Built for hotels from 1 to 75+ rooms",
+          "body": "From a single boutique villa to a 75-room city hotel, the interface scales, beyond 75 rooms? We have a custom plan"
+        }
+      ]
+    },
+    "keyFeatures": {
+      "eyebrow": "PMS KEY FEATURES",
+      "h2": "The daily tools that make the front desk faster",
+      "subhead": "These are the hotel workflows Kasto PMS is being shaped around first: guest value, smarter room assignment, and compliance work that should not take half a day",
+      "items": [
+        {
+          "key": "guest-profile",
+          "title": "Guest profile with VIP levels",
+          "desc": "See VIP level, last stay date, total hotel spend, stay count, notes, preferences, and special requests from one profile",
+          "bullets": [
+            "VIP level and guest tags",
+            "Last stayed and repeat-stay history",
+            "Total spend across the hotel"
+          ],
+          "metric": "฿42,800",
+          "metricLabel": "lifetime spend",
+          "badge": "VIP Gold"
+        },
+        {
+          "key": "auto-assign",
+          "title": "Auto room assignment",
+          "desc": "Assign rooms automatically to maximise availability, reduce housekeeping cost, or open the plan by floor when teams need manual control",
+          "bullets": [
+            "Maximise availability mode",
+            "Minimise housekeeping cost mode",
+            "Open by floor for manual review"
+          ],
+          "metric": "18 rooms",
+          "metricLabel": "assigned in one action",
+          "badge": "Floor view"
+        },
+        {
+          "key": "tm30",
+          "title": "TM30 immigration report",
+          "desc": "Prepare guest data for TM30 reporting and export the file your team needs for immigration submission",
+          "bullets": [
+            "Guest nationality and passport fields",
+            "Arrival and stay-date checks",
+            "Export-ready immigration report"
+          ],
+          "metric": "1 click",
+          "metricLabel": "export report",
+          "badge": "TM30"
+        }
+      ]
+    },
+    "features": {
+      "h2": "Features in detail",
+      "tabs": [
+        {
+          "key": "frontdesk",
+          "label": "Front desk",
+          "bullets": [
+            "Drag-and-drop calendar",
+            "Group bookings & walk-ins",
+            "Auto room assignment by availability, cost, or floor",
+            "Multi-folio & split bills",
+            "Room assignments"
+          ]
+        },
+        {
+          "key": "crm",
+          "label": "Guest CRM",
+          "bullets": [
+            "Guest profiles & stay history",
+            "VIP levels, last stay, and total hotel spend",
+            "Preferences & allergies",
+            "Repeat-guest tracking",
+            "Marketing tags"
+          ]
+        },
+        {
+          "key": "housekeeping",
+          "label": "Housekeeping",
+          "bullets": [
+            "Room status board",
+            "Staff assignment",
+            "Mobile-friendly interface",
+            "Departure / arrival lists"
+          ]
+        },
+        {
+          "key": "rates",
+          "label": "Rates & inventory",
+          "bullets": [
+            "Rate plans & seasons",
+            "Packages & derived rates",
+            "Restrictions & stop-sells",
+            "OTA rate push"
+          ]
+        },
+        {
+          "key": "reporting",
+          "label": "Reporting",
+          "bullets": [
+            "Daily revenue & occupancy",
+            "ADR, RevPAR, source mix",
+            "Custom date ranges",
+            "TM30 immigration report export",
+            "Export to Excel"
+          ]
+        },
+        {
+          "key": "integrations",
+          "label": "Integrations",
+          "bullets": [
+            "All major OTAs",
+            "Kasto RMS & Rate Insight",
+            "Accounting (Xero, QuickBooks)",
+            "Payment gateways & door locks"
+          ]
+        }
+      ]
+    },
+    "pricing": {
+      "h2": "Simple, room-based pricing",
+      "subhead": "All plans include unlimited users, 24/7 support, free onboarding, and free data migration",
+      "plans": [
+        {
+          "name": "Starter",
+          "rooms": "1–49 rooms",
+          "price": "฿3,000",
+          "period": "/ month",
+          "cta": "Start free trial",
+          "highlight": false
+        },
+        {
+          "name": "Growth",
+          "rooms": "50–75 rooms",
+          "price": "฿5,500",
+          "period": "/ month",
+          "cta": "Start free trial",
+          "highlight": true
+        },
+        {
+          "name": "Enterprise",
+          "rooms": "75+ rooms",
+          "price": "Custom",
+          "period": "",
+          "cta": "Contact us",
+          "highlight": false
+        }
+      ]
+    },
+    "migration": {
+      "h2": "Switching is easier than you think",
+      "points": [
+        "Free data migration from eZee, Cloudbeds, Opera, Smile, and any major PMS",
+        "Dedicated onboarding specialist",
+        "Typical go-live: 2 weeks",
+        "Staff training included"
+      ]
+    },
+    "faq": [
+      {
+        "q": "Is my data secure?",
+        "a": "Yes. Your data is encrypted at rest and in transit, hosted on enterprise-grade cloud infrastructure with daily backups and 99.9% uptime SLA"
+      },
+      {
+        "q": "Can I keep my existing channel manager?",
+        "a": "Yes, Kasto PMS integrates with SiteMinder, STAAH, eZee, Cloudbeds, and most modern channel managers via 2-way API"
+      },
+      {
+        "q": "What if I have multiple properties?",
+        "a": "Growth and Enterprise plans include multi-property view, you can manage all properties from a single login"
+      },
+      {
+        "q": "Do you integrate with my POS / door locks / accounting?",
+        "a": "Yes — we integrate with major Thai POS systems, smart lock systems, Xero, and QuickBooks, ask us about your specific setup"
+      },
+      {
+        "q": "What does 75+ rooms pricing look like?",
+        "a": "Enterprise pricing is custom based on room count, integrations, and desired SLA, most properties in this tier pay between ฿8,000–฿15,000/month"
+      },
+      {
+        "q": "Can I try it before I commit?",
+        "a": "Yes — we offer a 14-day free trial with full access to all features and a demo property pre-loaded"
+      }
+    ],
+    "cta": {
+      "cta1": "Start free trial",
+      "cta2": "Book a demo"
+    }
+  },
+  "rms": {
+    "hero": {
+      "eyebrow": "KASTO RMS",
+      "h1": "Yield like a chain, without hiring one",
+      "subhead": "Kasto RMS watches your occupancy, your pickup, and your competitors in real time — then adjusts your rates within the boundaries you set, so you stop leaving money on the table at 11pm on a Tuesday",
+      "cta1": "Get a custom quote",
+      "cta2": "Book a demo"
+    },
+    "how": {
+      "h2": "How it works",
+      "steps": [
+        {
+          "n": "01",
+          "title": "You set the rules",
+          "desc": "Floor rates, ceiling rates, room-type relationships, channel restrictions, Kasto RMS never goes outside the strategy you defined"
+        },
+        {
+          "n": "02",
+          "title": "The system watches everything",
+          "desc": "Occupancy pickup, competitor rates from Kasto Rate Insight, booking pace vs forecast, day of week, seasonality, local events"
+        },
+        {
+          "n": "03",
+          "title": "Prices adjust automatically",
+          "desc": "Choose full automation or recommendation-only mode, every change is logged, explained, and reversible"
+        }
+      ]
+    },
+    "engine": {
+      "h2": "What's inside the engine",
+      "features": [
+        {
+          "title": "Real-time yielding",
+          "desc": "Re-prices as occupancy moves, not once a day"
+        },
+        {
+          "title": "Demand forecast",
+          "desc": "Predictive model trained on your data + market signals"
+        },
+        {
+          "title": "Competitor-aware",
+          "desc": "Pulls live rates from Kasto Rate Insight"
+        },
+        {
+          "title": "Pickup-driven",
+          "desc": "Reacts to booking velocity, not just absolute occupancy"
+        },
+        {
+          "title": "Rule-based guardrails",
+          "desc": "You always control the floor and ceiling"
+        },
+        {
+          "title": "Room-type yielding",
+          "desc": "Each room type prices independently"
+        },
+        {
+          "title": "Open pricing",
+          "desc": "Yield by channel, segment, LOS, and date independently"
+        },
+        {
+          "title": "Audit log",
+          "desc": "Every recommendation fully explained and reversible"
+        }
+      ]
+    },
+    "before_after": {
+      "h2": "What you stop doing",
+      "before": "Before Kasto RMS",
+      "after": "With Kasto RMS",
+      "rows": [
+        {
+          "before": "Updating rates manually every morning",
+          "after": "Rates update themselves, 24/7"
+        },
+        {
+          "before": "Missing the Tuesday-night demand spike",
+          "after": "Caught and priced in real time"
+        },
+        {
+          "before": "Pricing all room types the same",
+          "after": "Each room type yields independently"
+        },
+        {
+          "before": "Hoping your revenue manager is awake",
+          "after": "The system never sleeps"
+        },
+        {
+          "before": "Reactive, gut-feel decisions",
+          "after": "Data-backed, fully logged decisions"
+        }
+      ]
+    },
+    "pricing": {
+      "h2": "Pricing",
+      "desc": "Custom — based on rooms, integrations, and whether you want recommendation-only or full automation, most properties pay between ฿8,000 and ฿20,000 per month",
+      "cta": "Get a custom quote"
+    },
+    "faq": [
+      {
+        "q": "How is this different from a manual rate rule in my channel manager?",
+        "a": "Channel manager rules are static — you set them once and they don't react to demand, Kasto RMS adjusts continuously based on real-time occupancy, pickup, and competitor rates"
+      },
+      {
+        "q": "Will it ever go wild on pricing?",
+        "a": "No, you define floor and ceiling rates per room type and channel, the system never prices outside those boundaries, ever"
+      },
+      {
+        "q": "Do I need to use Kasto PMS to use Kasto RMS?",
+        "a": "No, we integrate with any modern cloud PMS via 2-way API, Kasto PMS is recommended for the tightest data loop, but not required"
+      },
+      {
+        "q": "How long until it learns my property?",
+        "a": "The model is useful from day one using market signals, full historical calibration typically takes 30–60 days of live data"
+      },
+      {
+        "q": "What data do you need from me?",
+        "a": "Historical reservations, rate history, and room-type setup, we handle the data migration with your PMS team"
+      }
+    ]
+  },
+  "bookingEngine": {
+    "eyebrow": "KASTO BOOKING ENGINE",
+    "status": "Coming soon · 2026",
+    "h1": "Direct bookings, zero commission, coming soon",
+    "subhead": "We're building a booking engine that converts, lightning fast, mobile-first, fully integrated with Kasto PMS, RMS, and Rate Insight — so you finally have a direct channel that competes with the OTAs on speed, not just price",
+    "capture": "Be first to know when we launch",
+    "capturePlaceholder": "your@email.com",
+    "captureBtn": "Notify me",
+    "consulting": "In the meantime, we'll happily set up a third-party booking engine for you as part of our consulting service"
+  },
+  "channelManager": {
+    "hero": {
+      "eyebrow": "KASTO CHANNEL MANAGER",
+      "h1": "Connect every OTA without leaving Kasto",
+      "subhead": "Kasto Channel Manager gives hotels reliable OTA distribution inside the Kasto stack. Sync rates, availability, restrictions, and bookings across 56 OTA and distribution partners from one place",
+      "cta": "Book a connectivity demo"
+    },
+    "features": [
+      {
+        "title": "56 OTA and distribution partners",
+        "desc": "Connect Booking.com, Airbnb, Expedia, Agoda, Trip.com, Hostelworld, and regional distribution channels without building one-off integrations"
+      },
+      {
+        "title": "Rates, availability, and restrictions sync",
+        "desc": "Push room rates, inventory, stop-sell rules, minimum stay, availability offsets, and max availability controls from your connected stack"
+      },
+      {
+        "title": "Reservation flow back to PMS",
+        "desc": "Receive new, modified, and cancelled bookings with OTA reservation IDs, guest details, stay dates, and room breakdowns"
+      },
+      {
+        "title": "Channel logs and full sync",
+        "desc": "View connection logs, run full syncs, activate or deactivate channels, and pull future bookings where the OTA supports it"
+      },
+      {
+        "title": "Built into Kasto",
+        "desc": "Connectivity sits inside the Kasto experience, so your team works from one product and one support team"
+      },
+      {
+        "title": "Enterprise-grade reliability",
+        "desc": "Built on modern REST API and webhook infrastructure with 99.9% uptime SLA, sub-100ms response targets, GDPR, and PCI DSS compliance"
+      }
+    ],
+    "flow": {
+      "h2": "Distribution that fits the rest of your revenue stack",
+      "steps": [
+        {
+          "title": "PMS updates inventory",
+          "desc": "Room availability, restrictions, and rate plans stay clean at the source"
+        },
+        {
+          "title": "Channel Manager pushes to OTAs",
+          "desc": "Mapped channel rates go to Booking.com, Expedia, Airbnb, Agoda, Trip.com, and more"
+        },
+        {
+          "title": "Bookings return to Kasto",
+          "desc": "New, modified, and cancelled reservations flow back into operations and revenue reporting"
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "56",
+        "label": "OTA integrations"
+      },
+      {
+        "value": "99.9%",
+        "label": "uptime SLA"
+      },
+      {
+        "value": "<100ms",
+        "label": "response target"
+      }
+    ],
+    "integrations": {
+      "h2": "Highlighted OTA channels",
+      "subhead": "Show the channels hoteliers recognize first, with 56 total OTA and distribution integrations available behind the scenes"
+    },
+    "cta": {
+      "headline": "Keep every channel in sync from one Kasto stack",
+      "cta1": "Book a demo",
+      "cta2": "Talk to a connectivity expert"
+    }
+  },
+  "rateInsight": {
+    "hero": {
+      "eyebrow": "KASTO RATE INSIGHT",
+      "h1": "See every competitor, price with confidence",
+      "subhead": "A rate shopping tool that tracks up to 10 competitor hotels in real time, alerts you when rates move, and recommends what you should be charging — based on actual market data, not guesswork",
+      "cta": "Try Rate Insight free for 14 days"
+    },
+    "features": [
+      {
+        "title": "Shop up to 10 competitors",
+        "desc": "Pick the hotels that actually matter — your real compset, not whatever an algorithm guessed, track BAR, member rates, and OTA-specific pricing across Booking, Agoda, Expedia, and direct"
+      },
+      {
+        "title": "Real-time price alerts",
+        "desc": "Get a Line / email / Slack notification the moment a competitor drops or raises rates, no more refreshing OTA pages manually"
+      },
+      {
+        "title": "Pricing recommendations",
+        "desc": "We don't just show you the data — we tell you what to do with it, recommended rate based on your position in the compset, your occupancy, and the demand outlook"
+      },
+      {
+        "title": "Historical price intelligence",
+        "desc": "Every rate movement is stored, build a real understanding of how your compset prices by season, by day-of-week, by event"
+      }
+    ],
+    "who": {
+      "h2": "Who it's for",
+      "items": [
+        "Independent hotels who can't justify Lighthouse or OTA Insight pricing",
+        "Revenue managers tired of manually checking OTA pages",
+        "Hotels using Kasto RMS who want the cleanest possible data feed"
+      ]
+    },
+    "pricing": {
+      "h2": "Pricing",
+      "desc": "From ฿4,500 / month for up to 10 competitor hotels, includes price recommendations, unlimited alerts, and 12 months of history",
+      "cta": "Try Rate Insight free for 14 days"
+    }
+  },
+  "digitalMarketing": {
+    "hero": {
+      "eyebrow": "KASTO DIGITAL MARKETING",
+      "h1": "Marketing that actually fills rooms",
+      "subhead": "We run ads, social, and SEO for hotels and restaurants — and only for hotels and restaurants, no generic agency that 'also does hospitality', just specialists who know how to turn an impression into a booking",
+      "cta": "Get a marketing audit"
+    },
+    "services": [
+      {
+        "title": "Paid social",
+        "desc": "Meta (Facebook + Instagram), TikTok ads built for the hotel funnel"
+      },
+      {
+        "title": "Search ads (SEM)",
+        "desc": "Google Ads with hotel-specific ad extensions and metasearch"
+      },
+      {
+        "title": "Search optimisation (SEO)",
+        "desc": "On-page, local, technical SEO for hotel and restaurant websites"
+      },
+      {
+        "title": "Social content",
+        "desc": "Daily posts, reels, stories — managed for you, in your brand voice"
+      },
+      {
+        "title": "TikTok strategy",
+        "desc": "Short-form video for hotels and F&B, hooks that work, trends that fit"
+      },
+      {
+        "title": "Metasearch & OTA ads",
+        "desc": "Google Hotel Ads, Trivago, TripAdvisor, plus OTA-internal advertising"
+      }
+    ],
+    "howWeWork": {
+      "h2": "How we work",
+      "steps": [
+        {
+          "phase": "Week 1–2",
+          "title": "Audit & strategy",
+          "desc": "Deep dive on your current channels, compset, conversion funnel, and brand, output: a 90-day plan"
+        },
+        {
+          "phase": "Month 1–3",
+          "title": "Launch & optimise",
+          "desc": "Creative, copy, targeting, daily optimisation, weekly reporting"
+        },
+        {
+          "phase": "Month 3+",
+          "title": "Scale what works",
+          "desc": "Double down on winning creatives, expand to new channels, refine attribution"
+        }
+      ]
+    },
+    "different": {
+      "h2": "What's different",
+      "points": [
+        "We only work with hotels and restaurants — every campaign benefits from cross-client learning",
+        "We share data with your Kasto RMS — so ad spend follows demand, not the other way around",
+        "Real ROAS attribution, including direct bookings via Booking Engine",
+        "Native Thai team, native English copy team"
+      ]
+    },
+    "pricing": {
+      "h2": "Pricing",
+      "desc": "Engagements start at ฿35,000 / month for management + ad spend handled separately, larger properties and multi-property groups: custom, restaurants: from ฿18,000 / month",
+      "cta": "Get a marketing audit"
+    }
+  },
+  "consulting": {
+    "hero": {
+      "eyebrow": "KASTO CONSULTING · REVENUE & E-COMMERCE",
+      "h1": "We don't just sell tools, we run your revenue",
+      "subhead": "Kasto Consulting is the team that already manages revenue and OTA strategy for 75+ properties across Thailand, software is optional, strategy is not",
+      "cta": "Book a strategy call"
+    },
+    "pitch": "Most hotels under 100 rooms can't justify a full-time revenue manager, but without one, you're outgunned by every chain and every OTA — Kasto Consulting solves that with a senior revenue team that knows your market, your compset, and your numbers, we don't replace your team, we become the part of it you can't afford to hire",
+    "services": [
+      {
+        "title": "OTA channel management",
+        "desc": "Pricing, content, promotions, B.Genius / Agoda EYI / Expedia Optimizer, daily ops across every channel"
+      },
+      {
+        "title": "Revenue strategy",
+        "desc": "Rate structures, segmentation, distribution mix, annual planning"
+      },
+      {
+        "title": "Performance reporting",
+        "desc": "Weekly + monthly owner reports, board-ready commercial dashboards"
+      },
+      {
+        "title": "Content & merchandising",
+        "desc": "OTA listing optimisation, photography review, copy, ranking levers"
+      },
+      {
+        "title": "Crisis & recovery",
+        "desc": "Repositioning after slumps, post-construction reopenings, rate parity issues"
+      },
+      {
+        "title": "Tech stack consulting",
+        "desc": "Choosing the right PMS / channel manager / RMS, even when it isn't ours"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "75+",
+        "label": "Properties currently managed"
+      },
+      {
+        "value": "10+",
+        "label": "Years average team OTA experience"
+      },
+      {
+        "value": "+22%",
+        "label": "Average RevPAR lift in first year"
+      }
+    ],
+    "tiers": [
+      {
+        "name": "Audit",
+        "desc": "One-time deep dive, output: a 30-page commercial audit + 90-day action plan",
+        "price": "From ฿35,000",
+        "cta": "Get started"
+      },
+      {
+        "name": "Managed revenue",
+        "desc": "We run your OTA channels and revenue strategy month over month",
+        "price": "From ฿25,000 / month",
+        "cta": "Talk to us"
+      },
+      {
+        "name": "Full e-commerce partnership",
+        "desc": "Revenue + marketing + tech stack, all under one team, multi-property groups",
+        "price": "Custom",
+        "cta": "Contact us"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I have to use Kasto software to work with the consulting team?",
+        "a": "No, bring whatever stack you have, we work with any PMS, channel manager, or RMS"
+      },
+      {
+        "q": "Will you work with my existing revenue manager?",
+        "a": "Yes, we're additive — we work alongside your team and fill the gaps, not replace anyone"
+      },
+      {
+        "q": "What's the minimum engagement?",
+        "a": "3 months for managed revenue, the audit is a one-time engagement with no follow-on obligation"
+      },
+      {
+        "q": "Are there hotels you won't work with?",
+        "a": "Yes — if we already manage your direct competitor, we'll decline to avoid conflict of interest"
+      }
+    ]
+  },
+  "pricing": {
+    "hero": {
+      "eyebrow": "PRICING",
+      "h1": "Simple, room-based pricing",
+      "subhead": "Pay for the rooms you have, nothing else, no setup fees, no per-user fees, no surprise add-ons"
+    },
+    "plans": [
+      {
+        "name": "Starter",
+        "rooms": "1–49 rooms",
+        "price": "฿3,000",
+        "period": "/ month",
+        "highlight": false,
+        "badge": null,
+        "features": [
+          "Unlimited users",
+          "Built-in guest CRM",
+          "Reporting & analytics",
+          "Free data migration",
+          "24/7 support",
+          "Channel manager integration",
+          "Front desk & reservations",
+          "Housekeeping module"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Growth",
+        "rooms": "50–75 rooms",
+        "price": "฿5,500",
+        "period": "/ month",
+        "highlight": true,
+        "badge": "Most popular",
+        "features": [
+          "Everything in Starter",
+          "Priority support",
+          "Advanced reporting",
+          "Multi-property view",
+          "Onboarding workshop",
+          "Dedicated setup call"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Enterprise",
+        "rooms": "75+ rooms",
+        "price": "Custom",
+        "period": "",
+        "highlight": false,
+        "badge": null,
+        "features": [
+          "Everything in Growth",
+          "Dedicated account manager",
+          "Custom integrations",
+          "Multi-property consolidated",
+          "SLA guarantee",
+          "White-glove onboarding"
+        ],
+        "cta": "Contact us"
+      }
+    ],
+    "otherProducts": {
+      "h2": "Other products",
+      "items": [
+        {
+          "name": "Kasto RMS",
+          "price": "From ฿8,000 / month",
+          "href": "/products/rms"
+        },
+        {
+          "name": "Kasto Rate Insight",
+          "price": "฿4,500 / month",
+          "href": "/products/rate-insight"
+        },
+        {
+          "name": "Kasto Digital Marketing",
+          "price": "From ฿35,000 / month",
+          "href": "/products/digital-marketing"
+        },
+        {
+          "name": "Kasto Consulting",
+          "price": "From ฿25,000 / month",
+          "href": "/products/consulting"
+        },
+        {
+          "name": "Kasto Booking Engine",
+          "price": "Coming soon",
+          "href": "/products/booking-engine"
+        }
+      ]
+    },
+    "comparison": {
+      "h2": "Full feature comparison",
+      "feature": "Feature",
+      "starter": "Starter",
+      "growth": "Growth",
+      "enterprise": "Enterprise",
+      "features": [
+        "Unlimited users",
+        "Built-in guest CRM",
+        "Front desk & reservations",
+        "Housekeeping module",
+        "Reporting & analytics",
+        "Channel manager integration",
+        "Free data migration",
+        "24/7 support",
+        "Priority support",
+        "Advanced reporting",
+        "Multi-property view",
+        "Dedicated account manager",
+        "Custom integrations",
+        "SLA guarantee",
+        "White-glove onboarding"
+      ]
+    },
+    "packageDetails": {
+      "eyebrow": "PACKAGE DETAILS",
+      "h2": "Service pricing from the current package sheet",
+      "desc": "PMS pricing stays room-based above, these are the additional revenue, marketing, SEO, SEM, and website packages available for hotels that want Kasto to run more of the commercial stack",
+      "priceNote": "All service prices are shown in THB, final quotation depends on room count, scope, ad spend, VAT, and integrations",
+      "source": "Source: Package Price + Details.xlsx — ad spend, VAT, and custom integrations may be quoted separately"
+    },
+    "cta": {
+      "headline": "Not sure which plan fits?",
+      "primary": "Talk to us",
+      "secondary": "Book a demo"
+    },
+    "faq": [
+      {
+        "q": "Are there any setup fees?",
+        "a": "No setup fees, ever, onboarding and data migration are included in every plan"
+      },
+      {
+        "q": "Is there a free trial?",
+        "a": "Yes — 14 days free on Starter and Growth plans, no credit card required"
+      },
+      {
+        "q": "Can I switch plans later?",
+        "a": "Yes, you can upgrade or downgrade at any time, changes take effect on your next billing date"
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "Bank transfer (Thai baht), credit card, and PromptPay, invoicing available for annual plans"
+      },
+      {
+        "q": "Do you offer multi-property discounts?",
+        "a": "Yes, contact us for portfolio pricing if you manage 3+ properties"
+      },
+      {
+        "q": "Are prices inclusive of VAT?",
+        "a": "Prices shown exclude Thai VAT (7%). Invoices issued by บริษัท โอกาสโต จำกัด (Okasto Co., Ltd.) include full VAT"
+      }
+    ]
+  },
+  "customers": {
+    "hero": {
+      "h1": "75+ hotels, one revenue team",
+      "subhead": "From boutique resorts in Koh Samui to city hotels in Bangkok, the Kasto team manages revenue and distribution for properties across Thailand"
+    },
+    "caseStudiesHeading": "Case studies",
+    "caseStudies": [
+      {
+        "name": "Phuvaree Resort",
+        "location": "Phuket",
+        "rooms": 40,
+        "metric": "+26% RevPAR year over year",
+        "type": "Resort"
+      },
+      {
+        "name": "The GEMS MINING Pool Villas Pattaya",
+        "location": "Pattaya",
+        "rooms": 18,
+        "metric": "+31% direct revenue in 6 months",
+        "type": "Pool villas"
+      },
+      {
+        "name": "PAMA Khaoyai Lifestyle Pool Villas",
+        "location": "Khao Yai",
+        "rooms": 22,
+        "metric": "+22% occupancy in low season",
+        "type": "Pool villas"
+      }
+    ],
+    "testimonialsHeading": "What our clients say",
+    "testimonials": [
+      {
+        "quote": "The Kasto team took over our OTA and revenue strategy end to end. Occupancy and ADR moved up together for the first time, and our weekend nights finally sell at the right price",
+        "name": "K. Roang",
+        "role": "Owner",
+        "property": "Krabi Resort"
+      },
+      {
+        "quote": "Rate Insight shows me exactly where I sit against my comp set every morning. We stopped underpricing on weekends and ADR is up across the board",
+        "name": "K. Pakboong",
+        "role": "Director of Sales",
+        "property": "The Narathiwas Hotel & Residence Sathorn, Bangkok"
+      },
+      {
+        "quote": "Running several properties used to mean several systems. With Kasto's channel manager and one dashboard, my team now manages every hotel from the same place",
+        "name": "K. Jan",
+        "role": "Owner",
+        "property": "Hotel J Group"
+      }
+    ],
+    "cta": {
+      "text": "Want results like these?",
+      "btn": "Book a demo"
+    }
+  },
+  "about": {
+    "hero": {
+      "h1": "Built by people who run hotels",
+      "subhead": "Kasto is the software arm of OTAs X — a revenue and e-commerce consultancy that has been managing properties across Thailand since 2014"
+    },
+    "story": {
+      "h2": "From consulting to software",
+      "body": "OTAs X started as a hands-on revenue management team, working with independent hotels to compete on the OTAs — after a decade of manually managing rate strategies, we built the tools we wished existed, Kasto is the result — software designed by people who have sat at the front desk, stared at Booking.com extranets, and seen what actually moves RevPAR, we operate under บริษัท โอกาสโต จำกัด (Okasto Co., Ltd.), registered in Thailand"
+    },
+    "valuesHeading": "How we work",
+    "values": [
+      {
+        "title": "Honest",
+        "desc": "We tell you what we see in the data, not what you want to hear"
+      },
+      {
+        "title": "Specific",
+        "desc": "+22% RevPAR — not 'improve your revenue', every claim is a real number"
+      },
+      {
+        "title": "Additive",
+        "desc": "We work alongside your team, we don't replace the people who know your property"
+      },
+      {
+        "title": "Long-term",
+        "desc": "We decline clients where we already manage a direct competitor, conflict-free by design"
+      }
+    ],
+    "team": [
+      {
+        "name": "Okasto Team",
+        "role": "Founder & CEO",
+        "bio": "10+ years building revenue strategy for Thai independent hotels"
+      },
+      {
+        "name": "Revenue Team",
+        "role": "Revenue Managers",
+        "bio": "Former OTA account managers, revenue managers, and hotel operators"
+      }
+    ],
+    "legal": {
+      "h2": "Company information",
+      "name": "บริษัท โอกาสโต จำกัด (Okasto Co., Ltd.)",
+      "registration": "Registered in Thailand",
+      "address": "15/4 Moo 5, Bang Rak Yai, Bang Bua Thong, Nonthaburi 11110"
+    }
+  },
+  "contact": {
+    "hero": {
+      "h1": "Get in touch",
+      "subhead": "We reply within 1 business day"
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "hotel": "Hotel name",
+      "rooms": "Number of rooms",
+      "phone": "Phone number",
+      "interest": "Interested in",
+      "message": "Message",
+      "submit": "Send message",
+      "interests": [
+        "PMS",
+        "RMS",
+        "Rate Insight",
+        "Digital Marketing",
+        "Consulting"
+      ]
+    },
+    "info": {
+      "address": "15/4 Moo 5, Bang Rak Yai, Bang Bua Thong, Nonthaburi 11110",
+      "email": "phusit@okasto.com",
+      "phone": "+66 97 952 6154",
+      "line": "13azz",
+      "response": "We reply within 1 business day"
+    }
+  },
+  "demo": {
+    "hero": {
+      "h1": "Book a demo",
+      "subhead": "30 minutes, screen share, no slides, your questions answered"
+    },
+    "expectHeading": "What to expect",
+    "expect": [
+      "30-minute live walkthrough, tailored to your property type",
+      "See the product working on a real demo property",
+      "Ask anything — our team have run hotels, not just sold software",
+      "No obligation, no hard sell"
+    ],
+    "testimonials": [
+      {
+        "quote": "Best 30 minutes I've spent on hotel tech in years, they knew exactly what questions to ask",
+        "name": "Owner",
+        "property": "Resort, Chiang Mai"
+      },
+      {
+        "quote": "We went from demo to live in 12 days, the onboarding was genuinely smooth",
+        "name": "GM",
+        "property": "Boutique hotel, Hua Hin"
+      }
+    ]
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "comingSoon": "Coming soon",
+    "contactUs": "Contact us",
+    "bookDemo": "Book a demo",
+    "startTrial": "Start free trial",
+    "getQuote": "Get a custom quote"
+  }
+}

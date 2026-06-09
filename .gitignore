@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# claude code
+.claude/
+
+# source photos (raw assets, not for web)
+/photos/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
